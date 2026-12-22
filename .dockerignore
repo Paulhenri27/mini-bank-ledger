@@ -1,0 +1,45 @@
+# Version control
+.git
+.gitignore
+.gitattributes
+
+# Docker files (prevents copying build configs into the image)
+Dockerfile*
+docker-compose*
+.dockerignore
+.docker/
+
+# Environment variables and secrets
+.env
+.env.*
+*.pem
+*.key
+secrets/
+credentials/
+
+# Build artifacts (generated inside the container)
+target/
+build/
+dist/
+out/
+
+
+
+# IDE and OS files
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Logs and test outputs
+*.log
+logs/
+coverage/
+**/test/
+**/tests/
+
+# Documentation
+*.md
+!README.md
+docs/
